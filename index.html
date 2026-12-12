@@ -1,0 +1,1439 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SS Control Security Services | Professional Security &amp; Trained Manpower</title>
+  <meta
+    name="description"
+    content="SS Control Security Services delivers trained security guards, bouncers, PSOs, armed gunmen, housekeeping staff, and event security across residential, commercial, and industrial sectors."
+  />
+
+  <!-- Fonts: Space Grotesk (Display), Plus Jakarta Sans (Body), JetBrains Mono (Telemetry) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#091022',
+            navy: '#101933',
+            goldAccent: '#F5B700',
+            cyanAccent: '#06B6D4',
+          },
+          fontFamily: {
+            display: ['Space Grotesk', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css?v=3" />
+
+  <!-- Three.js r128 & Lucide Icons via CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+  <script src="hero3d.js?v=4" defer></script>
+  <script src="app.js?v=4" defer></script>
+</head>
+<body class="bg-[#091022] text-slate-100 font-sans antialiased selection:bg-[#F5B700]/30 selection:text-amber-200 overflow-x-hidden">
+
+  <!-- Top Utility Contact Bar (Reference Inspired) -->
+  <div class="hidden lg:block bg-[#060B18] border-b border-white/10 text-xs text-slate-300 relative z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-6">
+        <a href="tel:+919718486714" class="inline-flex items-center gap-1.5 hover:text-[#F5B700] transition-colors font-mono">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-[#F5B700]"></i>
+          <span>+91 97184-86714</span>
+        </a>
+        <a href="mailto:sonukumar.sscss2025@outlook.com" class="inline-flex items-center gap-1.5 hover:text-[#F5B700] transition-colors">
+          <i data-lucide="mail" class="w-3.5 h-3.5 text-[#F5B700]"></i>
+          <span>sonukumar.sscss2025@outlook.com</span>
+        </a>
+        <span class="inline-flex items-center gap-1.5 text-slate-400">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5 text-[#F5B700]"></i>
+          <span>F-146, Ground Floor, Sanjay Colony, Bhatti Mines, New Delhi - 110074</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="tel:+919310636341" class="text-slate-300 hover:text-[#F5B700] font-mono transition-colors">+91 93106-36341</a>
+        <span class="text-white/20">|</span>
+        <a
+          href="https://wa.me/919718486714?text=Hello%20SS%20Control%20Security%20Services%2C%20I%20would%20like%20to%20request%20a%20security%20quote."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300 font-semibold transition-colors"
+        >
+          <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+          <span>WhatsApp 24/7</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header
+    id="site-header"
+    class="sticky top-0 inset-x-0 z-50 transition-all duration-300 border-b border-white/10 bg-[#091022]/90 backdrop-blur-xl"
+  >
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-3.5">
+        <!-- Brand Logo -->
+        <a href="#hero" class="flex items-center gap-3 group focus:outline-none">
+          <div class="relative flex items-center justify-center w-11 h-11 rounded-xl bg-white/[0.06] border border-[#F5B700]/40 p-1 group-hover:border-[#F5B700] transition-colors">
+            <img src="assets/logo.png" alt="SS Control Security Services Logo" class="w-full h-full object-contain" />
+          </div>
+          <div class="leading-tight">
+            <span class="font-display font-bold tracking-wider text-base sm:text-lg text-white block">
+              SS CONTROL
+            </span>
+            <span class="font-mono text-[10px] tracking-[0.2em] text-[#F5B700] uppercase block">
+              Security Services
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-7" aria-label="Primary Navigation">
+          <a href="#hero" class="nav-link text-sm font-medium text-slate-200 hover:text-[#F5B700] transition-colors">Home</a>
+          <a href="#why-us" class="nav-link text-sm font-medium text-slate-200 hover:text-[#F5B700] transition-colors">About Us</a>
+          <a href="#services" class="nav-link text-sm font-medium text-slate-200 hover:text-[#F5B700] transition-colors">Services</a>
+          <a href="#sectors" class="nav-link text-sm font-medium text-slate-200 hover:text-[#F5B700] transition-colors">Sectors</a>
+          <a href="#gallery" class="nav-link text-sm font-medium text-slate-200 hover:text-[#F5B700] transition-colors">Gallery</a>
+          <a href="#contact" class="nav-link text-sm font-medium text-slate-200 hover:text-[#F5B700] transition-colors">Contact Us</a>
+        </nav>
+
+        <!-- Desktop CTA + Mobile Menu Button -->
+        <div class="flex items-center gap-3">
+          <a
+            href="#contact"
+            class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#F5B700] hover:bg-amber-400 text-[#091022] font-display font-bold text-xs sm:text-sm tracking-wide shadow-[0_0_24px_rgba(245,183,0,0.32)] transition-all duration-300 hover:-translate-y-0.5"
+          >
+            <span>Request a Quote</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </a>
+
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl bg-white/5 border border-white/15 text-slate-200 hover:text-[#F5B700] hover:border-[#F5B700]/50 transition-colors"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <i data-lucide="menu" class="w-5 h-5" id="menu-icon-open"></i>
+            <i data-lucide="x" class="w-5 h-5 hidden" id="menu-icon-close"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div
+    id="mobile-drawer"
+    class="fixed inset-0 z-40 lg:hidden pointer-events-none opacity-0 transition-opacity duration-300"
+    aria-hidden="true"
+  >
+    <div id="mobile-drawer-backdrop" class="absolute inset-0 bg-[#091022]/85 backdrop-blur-md"></div>
+    <aside
+      id="mobile-drawer-panel"
+      class="absolute top-0 right-0 h-full w-[84%] max-w-sm bg-[#0E1730] border-l border-[#F5B700]/25 pt-24 pb-8 px-6 flex flex-col justify-between translate-x-full transition-transform duration-300 shadow-2xl overflow-y-auto"
+    >
+      <div class="space-y-2">
+        <p class="font-mono text-[11px] uppercase tracking-[0.2em] text-[#F5B700] mb-4">Navigation</p>
+        <a href="#hero" class="mobile-nav-link flex items-center justify-between py-3 px-4 rounded-xl bg-white/[0.04] border border-white/5 text-base font-medium text-slate-100 hover:border-[#F5B700]/50 transition-colors">
+          <span>Home</span><i data-lucide="chevron-right" class="w-4 h-4 text-slate-400"></i>
+        </a>
+        <a href="#why-us" class="mobile-nav-link flex items-center justify-between py-3 px-4 rounded-xl bg-white/[0.04] border border-white/5 text-base font-medium text-slate-100 hover:border-[#F5B700]/50 transition-colors">
+          <span>About Us &amp; Founders</span><i data-lucide="chevron-right" class="w-4 h-4 text-slate-400"></i>
+        </a>
+        <a href="#services" class="mobile-nav-link flex items-center justify-between py-3 px-4 rounded-xl bg-white/[0.04] border border-white/5 text-base font-medium text-slate-100 hover:border-[#F5B700]/50 transition-colors">
+          <span>Services</span><i data-lucide="chevron-right" class="w-4 h-4 text-slate-400"></i>
+        </a>
+        <a href="#sectors" class="mobile-nav-link flex items-center justify-between py-3 px-4 rounded-xl bg-white/[0.04] border border-white/5 text-base font-medium text-slate-100 hover:border-[#F5B700]/50 transition-colors">
+          <span>Sectors Served</span><i data-lucide="chevron-right" class="w-4 h-4 text-slate-400"></i>
+        </a>
+        <a href="#gallery" class="mobile-nav-link flex items-center justify-between py-3 px-4 rounded-xl bg-white/[0.04] border border-white/5 text-base font-medium text-slate-100 hover:border-[#F5B700]/50 transition-colors">
+          <span>Work Gallery</span><i data-lucide="chevron-right" class="w-4 h-4 text-slate-400"></i>
+        </a>
+        <a href="#contact" class="mobile-nav-link flex items-center justify-between py-3 px-4 rounded-xl bg-white/[0.04] border border-white/5 text-base font-medium text-slate-100 hover:border-[#F5B700]/50 transition-colors">
+          <span>Contact Us</span><i data-lucide="chevron-right" class="w-4 h-4 text-slate-400"></i>
+        </a>
+      </div>
+
+      <div class="space-y-3 pt-6 border-t border-white/10">
+        <a
+          href="#contact"
+          class="mobile-nav-link w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-[#F5B700] text-[#091022] font-display font-bold text-sm tracking-wide"
+        >
+          <span>Request a Quote</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </a>
+        <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-white/5 border border-white/10 text-xs">
+          <span class="text-[#F5B700] font-semibold flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-[#F5B700] animate-ping"></span>
+            24/7 Dispatch
+          </span>
+          <a href="tel:+919718486714" class="font-mono text-white font-semibold">+91 97184-86714</a>
+        </div>
+        <a
+          href="https://wa.me/919718486714?text=Hello%20SS%20Control%20Security%20Services%2C%20I%20would%20like%20to%20request%20a%20security%20inquiry."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="whatsapp-direct-link w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-500/15 border border-emerald-400/40 text-emerald-300 hover:bg-emerald-500/25 font-display font-semibold text-xs tracking-wide transition-colors"
+        >
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>WhatsApp Dispatch Desk</span>
+        </a>
+      </div>
+    </aside>
+  </div>
+
+  <main class="relative z-10">
+    <!-- 1. Hero Section (Dark Navy + Bold Gold Accents + 3D Shield & Team Visual) -->
+    <section id="hero" class="relative pt-10 pb-16 lg:pt-14 lg:pb-20 overflow-hidden bg-[#091022] tactical-grid-dark">
+      <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-[#F5B700]/10 blur-[140px] pointer-events-none" aria-hidden="true"></div>
+      <div class="absolute bottom-0 right-0 w-[30rem] h-[30rem] rounded-full bg-cyan-500/10 blur-[150px] pointer-events-none" aria-hidden="true"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+          <!-- Left Content Column -->
+          <div class="lg:col-span-6 space-y-6 relative z-20">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.06] border border-[#F5B700]/35 backdrop-blur-md">
+              <span class="w-2 h-2 rounded-full bg-[#F5B700]"></span>
+              <span class="font-mono text-[11px] tracking-[0.18em] text-[#F5B700] uppercase font-semibold">
+                Built For Protection • New Delhi
+              </span>
+            </div>
+
+            <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-[3.55rem] leading-[1.08] tracking-tight text-white">
+              Professional Security
+              <span class="text-[#F5B700]">Services You Can</span>
+              <span class="gold-underline">Trust</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-xl">
+              SS Control Security Services delivers trained manpower, strict supervision, continuous on-site training, and reliable protection across residential, commercial, and industrial sectors.
+            </p>
+
+            <!-- Pill CTAs (Reference Inspired, Hover triggers 3D Shield Pulse) -->
+            <div class="flex flex-wrap items-center gap-4 pt-1">
+              <a
+                href="#contact"
+                data-shield-pulse="true"
+                class="hero-cta-btn inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-[#F5B700] hover:bg-amber-400 text-[#091022] font-display font-bold text-sm sm:text-base shadow-[0_0_32px_rgba(245,183,0,0.35)] hover:-translate-y-0.5 transition-all duration-300"
+              >
+                <span>Book Now</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+              <a
+                href="#services"
+                data-shield-pulse="true"
+                class="hero-cta-btn inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full bg-white/[0.05] border border-white/25 hover:border-[#F5B700] text-white hover:text-[#F5B700] font-display font-semibold text-sm sm:text-base transition-all duration-300"
+              >
+                <span>Learn More</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+
+            <!-- Trust & Founder Avatar Strip (Reference Inspired) -->
+            <div class="pt-4 flex flex-wrap items-center gap-4">
+              <div class="flex -space-x-2.5">
+                <img src="assets/founders/santosh-kumar-singh.jpg" alt="Santosh Kumar Singh" class="w-10 h-10 rounded-full object-cover object-top border-2 border-[#091022]" />
+                <img src="assets/founders/sonu-kumar.jpg" alt="Sonu Kumar" class="w-10 h-10 rounded-full object-cover object-top border-2 border-[#091022]" />
+                <img src="assets/services/pso.jpg" alt="SS Control Officer" class="w-10 h-10 rounded-full object-cover object-top border-2 border-[#091022]" />
+                <span class="w-10 h-10 rounded-full bg-[#F5B700] text-[#091022] border-2 border-[#091022] flex items-center justify-center font-display font-bold text-xs">+500</span>
+              </div>
+              <div>
+                <p class="text-xs font-semibold text-white flex items-center gap-1.5">
+                  <span>11+ Sectors Protected</span>
+                  <span class="text-[#F5B700] tracking-tighter">★★★★★</span>
+                </p>
+                <p class="text-xs text-slate-400">Strict Supervision &amp; Pre-Duty Briefings</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Interactive 3D Tactical Shield + Team Badge -->
+          <div class="lg:col-span-6 relative">
+            <div
+              id="hero-3d-stage"
+              class="relative w-full h-[360px] sm:h-[440px] lg:h-[520px] rounded-3xl border border-[#F5B700]/25 bg-[#080B14]/90 backdrop-blur-sm overflow-hidden shadow-[0_24px_70px_rgba(0,0,0,0.65)]"
+            >
+              <!-- WebGL Fallback Artwork -->
+              <div
+                id="hero-webgl-fallback"
+                class="hidden absolute inset-0 items-center justify-center bg-[#07090F]"
+              >
+                <img src="assets/hero-shield-fallback.jpg" alt="SS Control 3D Security Shield" class="w-full h-full object-cover object-center" />
+              </div>
+
+              <!-- Three.js Interactive Canvas -->
+              <canvas id="hero-3d-canvas" class="w-full h-full block cursor-grab active:cursor-grabbing touch-pan-y"></canvas>
+
+              <!-- Top HUD Overlay -->
+              <div class="pointer-events-none absolute top-4 left-4 right-4 flex items-center justify-between text-[11px] font-mono">
+                <span class="px-3 py-1 rounded-full bg-[#091022]/85 border border-[#F5B700]/40 text-[#F5B700]">
+                  SHIELD CORE // <span id="shield-status-label">LOCKED</span>
+                </span>
+                <span class="px-3 py-1 rounded-full bg-[#091022]/85 border border-white/15 text-slate-300 hidden sm:inline-flex items-center gap-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#F5B700]"></span>
+                  DRAG TO INSPECT 3D SHIELD
+                </span>
+              </div>
+
+              <!-- Bottom Team Strip Overlay -->
+              <div class="pointer-events-none absolute bottom-4 left-4 right-4 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 px-3.5 py-2 rounded-2xl bg-[#091022]/85 border border-white/15 backdrop-blur-md">
+                  <img src="assets/services/security-guards.jpg" alt="SS Control Security Team" class="w-11 h-11 rounded-xl object-cover object-top border border-[#F5B700]/40 shrink-0" />
+                  <div class="text-xs leading-tight">
+                    <p class="font-display font-bold text-white">Trained Manpower Unit</p>
+                    <p class="text-[#F5B700] font-mono text-[10px]">GUARDS • BOUNCERS • PSO • GUNMAN</p>
+                  </div>
+                </div>
+                <span class="hidden sm:inline-block px-3 py-2 rounded-xl bg-[#F5B700] text-[#091022] font-mono font-bold text-[11px]">
+                  24/7 ACTIVE
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bold Gold Marquee Ticker Strip (Signature Reference Visual) -->
+    <div class="bg-[#F5B700] text-[#091022] py-3.5 border-y border-amber-300 marquee-strip select-none">
+      <div class="marquee-track font-display font-bold text-sm sm:text-base tracking-wider uppercase">
+        <span>★ ENSURING SAFETY &amp; SECURITY</span>
+        <span>★ 24/7 RAPID RESPONSE</span>
+        <span>★ TRAINED SECURITY GUARDS</span>
+        <span>★ BOUNCER &amp; PSO SERVICES</span>
+        <span>★ LICENSED ARMED GUNMEN</span>
+        <span>★ EVENT CROWD MANAGEMENT</span>
+        <span>★ ON-SITE TRAINING SYSTEM</span>
+        <span>★ ENSURING SAFETY &amp; SECURITY</span>
+        <span>★ 24/7 RAPID RESPONSE</span>
+        <span>★ TRAINED SECURITY GUARDS</span>
+        <span>★ BOUNCER &amp; PSO SERVICES</span>
+        <span>★ LICENSED ARMED GUNMEN</span>
+        <span>★ EVENT CROWD MANAGEMENT</span>
+        <span>★ ON-SITE TRAINING SYSTEM</span>
+      </div>
+    </div>
+
+    <!-- 2. Crisp Light About Us, Stats, Mission/Vision & Founders Section (Reference Inspired) -->
+    <section id="why-us" class="py-20 lg:py-24 bg-white text-slate-900 relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <!-- Left Photo Collage + Circular Stamp -->
+          <div class="reveal lg:col-span-6 relative">
+            <div class="grid grid-cols-12 gap-4 items-center">
+              <div class="col-span-7 space-y-4">
+                <div class="rounded-2xl overflow-hidden shadow-xl border border-slate-200 aspect-[4/3]">
+                  <img src="assets/gallery/team-lineup.jpg" alt="SS Control guard briefing lineup" class="w-full h-full object-cover object-center" />
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-[#F5B700] text-[#091022] flex items-center justify-center shrink-0">
+                    <i data-lucide="shield-check" class="w-5 h-5"></i>
+                  </div>
+                  <div class="text-xs">
+                    <p class="font-display font-bold text-slate-900">100% Supervised Posts</p>
+                    <p class="text-slate-600">Pre-duty briefing &amp; regular quality checks</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-span-5">
+                <div class="rounded-2xl overflow-hidden shadow-xl border border-slate-200 aspect-[3/4] mt-8">
+                  <img src="assets/gallery/control-room.jpg" alt="SS Control 24/7 monitoring desk" class="w-full h-full object-cover object-center" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Rotating Circular Gold Seal (Reference Inspired) -->
+            <div class="hidden sm:flex absolute left-[52%] top-6 -translate-x-1/2 w-24 h-24 rounded-full bg-[#F5B700] text-[#091022] shadow-xl border-4 border-white items-center justify-center">
+              <div class="stamp-spin absolute inset-1.5 rounded-full border border-dashed border-[#091022]/50"></div>
+              <div class="text-center leading-tight px-2">
+                <span class="font-display font-bold text-[10px] uppercase block">24/7 Rapid</span>
+                <span class="font-display font-bold text-[10px] uppercase block">Protection</span>
+                <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 mx-auto mt-0.5"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Who We Are + Gold Stat Counters -->
+          <div class="reveal lg:col-span-6 space-y-6">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 border border-amber-300 text-amber-900 font-mono text-[11px] font-semibold uppercase tracking-wider">
+              <i data-lucide="circle-dot" class="w-3.5 h-3.5 text-[#D97706]"></i>
+              About Us // Who We Are
+            </span>
+
+            <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.6rem] text-[#091022] leading-tight">
+              <span class="text-[#D97706] underline decoration-[#F5B700] decoration-4 underline-offset-4">Delivering Protection</span> That Builds Trust &amp; Peace of Mind
+            </h2>
+
+            <p class="text-slate-600 text-base leading-relaxed">
+              SS Control Security Services is a trusted name in the security industry, delivering disciplined, reliable, and professional manpower solutions. Our focus is on prevention, vigilance, and rapid response to ensure complete safety of people, property, and assets across diverse environments.
+            </p>
+
+            <!-- Gold Animated Stats Strip -->
+            <div class="grid grid-cols-3 gap-4 pt-2 pb-2 border-y border-slate-200">
+              <div>
+                <div class="font-display font-bold text-2xl sm:text-3xl text-[#D97706] flex items-baseline">
+                  <span class="stat-counter" data-target="500" data-decimals="0">0</span><span>+</span>
+                </div>
+                <p class="text-xs font-medium text-slate-600 mt-1">Trained Personnel</p>
+              </div>
+              <div>
+                <div class="font-display font-bold text-2xl sm:text-3xl text-[#D97706]">24/7</div>
+                <p class="text-xs font-medium text-slate-600 mt-1">Strict Supervision</p>
+              </div>
+              <div>
+                <div class="font-display font-bold text-2xl sm:text-3xl text-[#D97706] flex items-baseline">
+                  <span class="stat-counter" data-target="11" data-decimals="0">0</span><span>+</span>
+                </div>
+                <p class="text-xs font-medium text-slate-600 mt-1">Sectors Protected</p>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+              <a
+                href="#contact"
+                class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#F5B700] hover:bg-amber-400 text-[#091022] font-display font-bold text-sm transition-colors shadow-md"
+              >
+                <span>Schedule Site Assessment</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mission & Vision Row -->
+        <div class="reveal grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+          <div class="light-card rounded-2xl p-6 sm:p-7 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-[#091022] text-[#F5B700] flex items-center justify-center shrink-0">
+              <i data-lucide="target" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-xl text-[#091022]">Our Mission</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mt-1.5">
+                To deliver high-quality security services through trained personnel, strong supervision, and ethical practices, ensuring safety, confidence, and peace of mind for every client we serve.
+              </p>
+            </div>
+          </div>
+
+          <div class="light-card rounded-2xl p-6 sm:p-7 flex items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-[#F5B700] text-[#091022] flex items-center justify-center shrink-0">
+              <i data-lucide="eye" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-xl text-[#091022]">Our Vision</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mt-1.5">
+                To be recognized as a leading security service provider known for professionalism, operational excellence, and long-term client trust.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Redesigned Executive "Meet Our Founders" Showcase -->
+        <div class="reveal rounded-3xl bg-[#091022] text-white p-6 sm:p-9 border border-slate-800 shadow-2xl space-y-7">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-white/10 pb-5">
+            <div>
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.06] border border-[#F5B700]/35 font-mono text-[11px] text-[#F5B700] uppercase tracking-wider mb-2.5">
+                Executive Leadership
+              </span>
+              <h3 class="font-display font-bold text-2xl sm:text-3xl text-white">
+                Meet Our <span class="gold-underline">Founders</span>
+              </h3>
+              <p class="text-sm text-slate-300 mt-2 max-w-2xl">
+                Hands-on leadership overseeing site risk assessments, guard training, and direct 24/7 client coordination.
+              </p>
+            </div>
+            <p class="text-[11px] font-mono text-slate-400 bg-white/[0.04] border border-white/10 px-3 py-2 rounded-xl shrink-0">
+              Click or drag photo onto portrait • Saved in <span class="text-[#F5B700]">assets/founders/</span>
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <!-- Founder 1: Santosh Kumar Singh -->
+            <article class="rounded-2xl bg-white/[0.04] border border-white/10 hover:border-[#F5B700]/45 transition-colors overflow-hidden grid grid-cols-1 sm:grid-cols-12">
+              <!-- Large Portrait Slot + Drag & Drop -->
+              <div
+                data-founder-dropzone="santosh"
+                class="sm:col-span-5 relative h-64 sm:h-auto sm:min-h-[260px] bg-[#101933] group cursor-pointer overflow-hidden"
+                title="Click or drop a photo to update Santosh Kumar Singh's portrait"
+              >
+                <img
+                  id="founder-img-santosh"
+                  src="assets/founders/santosh-kumar-singh.jpg"
+                  data-default-src="assets/founders/santosh-kumar-singh.jpg"
+                  alt="Santosh Kumar Singh - Co-Founder"
+                  class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#091022]/85 via-transparent to-transparent"></div>
+                <input id="founder-upload-santosh" type="file" accept="image/*" class="hidden" />
+                <button
+                  type="button"
+                  data-founder-upload="santosh"
+                  class="absolute bottom-3 left-3 right-3 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-[#091022]/85 hover:bg-[#F5B700] text-white hover:text-[#091022] border border-[#F5B700]/50 font-mono text-[11px] font-semibold backdrop-blur-md transition-colors"
+                >
+                  <i data-lucide="camera" class="w-3.5 h-3.5"></i>
+                  <span>Update Pic</span>
+                </button>
+              </div>
+
+              <!-- Founder Info & Direct Contacts -->
+              <div class="sm:col-span-7 p-5 sm:p-6 flex flex-col justify-between space-y-4">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-[#F5B700]/15 border border-[#F5B700]/40 font-mono text-[10px] font-semibold text-[#F5B700] uppercase">
+                      Co-Founder
+                    </span>
+                    <button
+                      type="button"
+                      id="founder-reset-santosh"
+                      data-founder-reset="santosh"
+                      class="hidden px-2.5 py-1 rounded-lg bg-white/5 hover:bg-rose-500/20 border border-white/10 text-[10px] font-mono text-slate-300 transition-colors"
+                    >
+                      Reset Photo
+                    </button>
+                  </div>
+                  <h4 class="font-display font-bold text-xl text-white">Santosh Kumar Singh</h4>
+                  <p class="text-xs font-medium text-[#F5B700]">Operations, Training &amp; Field Supervision</p>
+                  <p class="text-xs text-slate-300 leading-relaxed">
+                    Leads site risk assessments, pre-duty guard briefings, on-the-job training drills, and surprise quality inspections across all client posts.
+                  </p>
+                </div>
+
+                <div class="space-y-2.5 pt-3 border-t border-white/10">
+                  <p class="text-[11px] font-mono text-slate-300 truncate">Santoshkumar.sscss2025@outlook.com</p>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <a
+                      href="tel:+919310636341"
+                      class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#F5B700] hover:bg-amber-400 text-[#091022] font-display font-bold text-xs transition-colors"
+                    >
+                      <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+                      <span>+91 93106-36341</span>
+                    </a>
+                    <a
+                      href="https://wa.me/919310636341?text=Hello%20Santosh%20Kumar%20Singh%2C%20I%20would%20like%20to%20discuss%20SS%20Control%20Security%20Services."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-emerald-500/20 hover:bg-emerald-500 border border-emerald-400/40 text-emerald-300 hover:text-[#091022] font-display font-semibold text-xs transition-colors"
+                    >
+                      <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+                      <span>WhatsApp</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Founder 2: Sonu Kumar -->
+            <article class="rounded-2xl bg-white/[0.04] border border-white/10 hover:border-[#F5B700]/45 transition-colors overflow-hidden grid grid-cols-1 sm:grid-cols-12">
+              <!-- Large Portrait Slot + Drag & Drop -->
+              <div
+                data-founder-dropzone="sonu"
+                class="sm:col-span-5 relative h-64 sm:h-auto sm:min-h-[260px] bg-[#101933] group cursor-pointer overflow-hidden"
+                title="Click or drop a photo to update Sonu Kumar's portrait"
+              >
+                <img
+                  id="founder-img-sonu"
+                  src="assets/founders/sonu-kumar.jpg"
+                  data-default-src="assets/founders/sonu-kumar.jpg"
+                  alt="Sonu Kumar - Co-Founder"
+                  class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#091022]/85 via-transparent to-transparent"></div>
+                <input id="founder-upload-sonu" type="file" accept="image/*" class="hidden" />
+                <button
+                  type="button"
+                  data-founder-upload="sonu"
+                  class="absolute bottom-3 left-3 right-3 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-[#091022]/85 hover:bg-[#F5B700] text-white hover:text-[#091022] border border-[#F5B700]/50 font-mono text-[11px] font-semibold backdrop-blur-md transition-colors"
+                >
+                  <i data-lucide="camera" class="w-3.5 h-3.5"></i>
+                  <span>Update Pic</span>
+                </button>
+              </div>
+
+              <!-- Founder Info & Direct Contacts -->
+              <div class="sm:col-span-7 p-5 sm:p-6 flex flex-col justify-between space-y-4">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-[#F5B700]/15 border border-[#F5B700]/40 font-mono text-[10px] font-semibold text-[#F5B700] uppercase">
+                      Co-Founder
+                    </span>
+                    <button
+                      type="button"
+                      id="founder-reset-sonu"
+                      data-founder-reset="sonu"
+                      class="hidden px-2.5 py-1 rounded-lg bg-white/5 hover:bg-rose-500/20 border border-white/10 text-[10px] font-mono text-slate-300 transition-colors"
+                    >
+                      Reset Photo
+                    </button>
+                  </div>
+                  <h4 class="font-display font-bold text-xl text-white">Sonu Kumar</h4>
+                  <p class="text-xs font-medium text-[#F5B700]">Client Relations, Manpower &amp; Dispatch</p>
+                  <p class="text-xs text-slate-300 leading-relaxed">
+                    Oversees rapid guard, bouncer, PSO, and housekeeping deployments, SLA coordination, and 24/7 client support across Delhi NCR.
+                  </p>
+                </div>
+
+                <div class="space-y-2.5 pt-3 border-t border-white/10">
+                  <p class="text-[11px] font-mono text-slate-300 truncate">sonukumar.sscss2025@outlook.com</p>
+                  <div class="flex flex-wrap items-center gap-2">
+                    <a
+                      href="tel:+919718486714"
+                      class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#F5B700] hover:bg-amber-400 text-[#091022] font-display font-bold text-xs transition-colors"
+                    >
+                      <i data-lucide="phone" class="w-3.5 h-3.5"></i>
+                      <span>+91 97184-86714</span>
+                    </a>
+                    <a
+                      href="https://wa.me/919718486714?text=Hello%20Sonu%20Kumar%2C%20I%20would%20like%20to%20discuss%20SS%20Control%20Security%20Services."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-emerald-500/20 hover:bg-emerald-500 border border-emerald-400/40 text-emerald-300 hover:text-[#091022] font-display font-semibold text-xs transition-colors"
+                    >
+                      <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+                      <span>WhatsApp</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Deep Navy "Core Security Features & Operational Approach" (Signature Gold Arch Section from Reference) -->
+    <section id="fleet-tech" class="py-20 lg:py-24 bg-[#091022] text-white tactical-grid-dark relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div class="max-w-2xl">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.06] border border-[#F5B700]/35 font-mono text-[11px] text-[#F5B700] uppercase tracking-wider mb-3">
+              Our Operational Approach
+            </span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.65rem] text-white leading-tight">
+              <span class="gold-underline">Core Security Features</span> That Set Us Apart
+            </h2>
+            <p class="text-slate-300 mt-3">
+              From detailed site risk assessment to continuous on-the-job training and regular performance checks, every post follows strict SOPs.
+            </p>
+          </div>
+          <a
+            href="#contact"
+            class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#F5B700] hover:bg-amber-400 text-[#091022] font-display font-bold text-sm shrink-0 transition-colors"
+          >
+            <span>Book Site Audit</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <!-- Left Officer Portrait with Bold Gold Arch Backdrop (Reference Inspired) -->
+          <div class="reveal lg:col-span-5 flex justify-center">
+            <div class="relative w-full max-w-sm pt-6">
+              <div class="absolute inset-x-6 bottom-0 top-14 rounded-t-full bg-[#F5B700] shadow-[0_0_60px_rgba(245,183,0,0.28)]" aria-hidden="true"></div>
+              <div class="relative z-10 rounded-3xl overflow-hidden border-2 border-[#F5B700]/50 shadow-2xl bg-[#0E1730]">
+                <img
+                  src="assets/gallery/uniformed-officer.jpg"
+                  alt="SS Control uniformed security supervisor"
+                  class="w-full h-[380px] object-cover object-top"
+                />
+                <div class="p-4 bg-[#091022]/95 border-t border-white/10 flex items-center justify-between">
+                  <div>
+                    <p class="font-display font-bold text-sm text-white">Disciplined Supervision</p>
+                    <p class="text-xs text-[#F5B700] font-mono">ON-THE-JOB TRAINING SYSTEM</p>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-lg bg-[#F5B700] text-[#091022] font-mono font-bold text-xs">SOP</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Stacked Feature Cards -->
+          <div class="lg:col-span-7 space-y-4">
+            <div class="reveal dark-glass-card rounded-2xl p-5 sm:p-6 border border-white/10 flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-[#F5B700]/15 border border-[#F5B700]/40 text-[#F5B700] flex items-center justify-center shrink-0">
+                <i data-lucide="clipboard-check" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-lg text-white">Detailed Site Assessment &amp; Custom Plan</h3>
+                <p class="text-sm text-slate-300 mt-1">We start with a detailed site assessment to identify security risks and requirements, then design customized deployment plans.</p>
+              </div>
+            </div>
+
+            <div class="reveal dark-glass-card rounded-2xl p-5 sm:p-6 border border-white/10 flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-[#F5B700]/15 border border-[#F5B700]/40 text-[#F5B700] flex items-center justify-center shrink-0">
+                <i data-lucide="shield-alert" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-lg text-white">Pre-Duty Briefing &amp; Client-Specific SOPs</h3>
+                <p class="text-sm text-slate-300 mt-1">All guards receive proper briefing before duty covering access control, visitor management, and site-specific instructions.</p>
+              </div>
+            </div>
+
+            <div class="reveal dark-glass-card rounded-2xl p-5 sm:p-6 border border-white/10 flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-[#F5B700]/15 border border-[#F5B700]/40 text-[#F5B700] flex items-center justify-center shrink-0">
+                <i data-lucide="flame" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-lg text-white">Continuous On-the-Job Training System</h3>
+                <p class="text-sm text-slate-300 mt-1">Ongoing on-site training in emergency and fire safety, patrolling techniques, and rapid response keeps every unit alert.</p>
+              </div>
+            </div>
+
+            <div class="reveal dark-glass-card rounded-2xl p-5 sm:p-6 border border-white/10 flex items-start gap-4">
+              <div class="w-12 h-12 rounded-xl bg-[#F5B700]/15 border border-[#F5B700]/40 text-[#F5B700] flex items-center justify-center shrink-0">
+                <i data-lucide="activity" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h3 class="font-display font-bold text-lg text-white">Strict Supervision &amp; Client Coordination</h3>
+                <p class="text-sm text-slate-300 mt-1">Regular performance checks and continuous client coordination ensure reliable, disciplined, high-quality security service.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Crisp Light "Our Professional Security Services" Grid (All 6 PDF Services) -->
+    <section id="services" class="py-20 lg:py-24 bg-slate-50 text-slate-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal text-center max-w-3xl mx-auto mb-14">
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 border border-amber-300 text-amber-900 font-mono text-[11px] font-semibold uppercase tracking-wider mb-3">
+            Our Core Services
+          </span>
+          <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.65rem] text-[#091022]">
+            Our Professional <span class="text-[#D97706] underline decoration-[#F5B700] decoration-4 underline-offset-4">Security Services</span>
+          </h2>
+          <p class="text-slate-600 text-base mt-3">
+            Vetted, uniformed personnel across all six core protection and facility manpower categories.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+          <!-- 1. Security Guards -->
+          <article class="reveal tilt-card light-card rounded-2xl p-6 flex flex-col justify-between space-y-5 relative overflow-hidden group">
+            <div class="tilt-glare"></div>
+            <div class="relative z-10 space-y-4">
+              <div class="relative h-48 rounded-xl overflow-hidden bg-slate-900">
+                <img src="assets/services/security-guards.jpg" alt="SS Control uniformed Security Guards" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#091022]/85 text-[#F5B700] font-mono text-[10px] font-semibold">CORE 01</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-[#091022]">Security Guards</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Disciplined, uniformed security personnel trained in access control, visitor management, fire safety, and 24/7 perimeter patrolling.
+              </p>
+            </div>
+            <div class="relative z-10 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-500">Residential &amp; Commercial</span>
+              <button type="button" data-select-service="guards" class="service-request-btn inline-flex items-center gap-1.5 text-xs font-display font-bold text-[#091022] hover:text-[#D97706] transition-colors">
+                <span>Request Guard</span><i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- 2. Bouncer -->
+          <article class="reveal tilt-card light-card rounded-2xl p-6 flex flex-col justify-between space-y-5 relative overflow-hidden group">
+            <div class="tilt-glare"></div>
+            <div class="relative z-10 space-y-4">
+              <div class="relative h-48 rounded-xl overflow-hidden bg-slate-900">
+                <img src="assets/services/bouncer.jpg" alt="SS Control Bouncer Services" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#091022]/85 text-[#F5B700] font-mono text-[10px] font-semibold">CORE 02</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-[#091022]">Bouncer Services</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Physically fit, professionally trained bouncers for hospitality venues, restaurants, bars, private parties, and VIP zones.
+              </p>
+            </div>
+            <div class="relative z-10 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-500">Hospitality &amp; Venues</span>
+              <button type="button" data-select-service="bouncer" class="service-request-btn inline-flex items-center gap-1.5 text-xs font-display font-bold text-[#091022] hover:text-[#D97706] transition-colors">
+                <span>Request Bouncers</span><i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- 3. PSO -->
+          <article class="reveal tilt-card light-card rounded-2xl p-6 flex flex-col justify-between space-y-5 relative overflow-hidden group">
+            <div class="tilt-glare"></div>
+            <div class="relative z-10 space-y-4">
+              <div class="relative h-48 rounded-xl overflow-hidden bg-slate-900">
+                <img src="assets/services/pso.jpg" alt="SS Control Personal Security Officer PSO" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#091022]/85 text-[#F5B700] font-mono text-[10px] font-semibold">CORE 03</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-[#091022]">PSO (Personal Security Officer)</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Discreet, formally attired close-protection specialists for executives, VIP dignitaries, families, and transit security.
+              </p>
+            </div>
+            <div class="relative z-10 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-500">VIP Close Protection</span>
+              <button type="button" data-select-service="pso" class="service-request-btn inline-flex items-center gap-1.5 text-xs font-display font-bold text-[#091022] hover:text-[#D97706] transition-colors">
+                <span>Request PSO</span><i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- 4. Gunman -->
+          <article class="reveal tilt-card light-card rounded-2xl p-6 flex flex-col justify-between space-y-5 relative overflow-hidden group">
+            <div class="tilt-glare"></div>
+            <div class="relative z-10 space-y-4">
+              <div class="relative h-48 rounded-xl overflow-hidden bg-slate-900">
+                <img src="assets/services/gunman.jpg" alt="SS Control Licensed Armed Gunman" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#F5B700] text-[#091022] font-mono text-[10px] font-bold">CORE 04 • ARMED</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-[#091022]">Licensed Armed Gunman</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Verified armed protection personnel for banks, financial institutions, high-value warehouses, and industrial perimeters.
+              </p>
+            </div>
+            <div class="relative z-10 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-500">High-Security Assets</span>
+              <button type="button" data-select-service="gunman" class="service-request-btn inline-flex items-center gap-1.5 text-xs font-display font-bold text-[#091022] hover:text-[#D97706] transition-colors">
+                <span>Request Gunman</span><i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- 5. Event Services -->
+          <article class="reveal tilt-card light-card rounded-2xl p-6 flex flex-col justify-between space-y-5 relative overflow-hidden group">
+            <div class="tilt-glare"></div>
+            <div class="relative z-10 space-y-4">
+              <div class="relative h-48 rounded-xl overflow-hidden bg-slate-900">
+                <img src="assets/services/event-services.jpg" alt="SS Control Event Services & Crowd Management" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#091022]/85 text-[#F5B700] font-mono text-[10px] font-semibold">CORE 05 • EVENTS</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-[#091022]">Event Services &amp; Crowd Control</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Turnkey crowd management, pass screening, VIP cordons, and emergency egress control for summits, weddings, and events.
+              </p>
+            </div>
+            <div class="relative z-10 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-500">Short &amp; Multi-Day Ops</span>
+              <button type="button" data-select-service="event" class="service-request-btn inline-flex items-center gap-1.5 text-xs font-display font-bold text-[#091022] hover:text-[#D97706] transition-colors">
+                <span>Request Event Team</span><i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- 6. Housekeeping Staff -->
+          <article class="reveal tilt-card light-card rounded-2xl p-6 flex flex-col justify-between space-y-5 relative overflow-hidden group">
+            <div class="tilt-glare"></div>
+            <div class="relative z-10 space-y-4">
+              <div class="relative h-48 rounded-xl overflow-hidden bg-slate-900">
+                <img src="assets/services/housekeeping.jpg" alt="SS Control Housekeeping Staff" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#091022]/85 text-[#F5B700] font-mono text-[10px] font-semibold">CORE 06</span>
+              </div>
+              <h3 class="font-display font-bold text-xl text-[#091022]">Housekeeping Staff</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Background-verified, uniformed housekeeping teams maintaining spotless hygiene for offices, hospitals, malls, and societies.
+              </p>
+            </div>
+            <div class="relative z-10 pt-4 border-t border-slate-100 flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-500">Facility Hygiene</span>
+              <button type="button" data-select-service="housekeeping" class="service-request-btn inline-flex items-center gap-1.5 text-xs font-display font-bold text-[#091022] hover:text-[#D97706] transition-colors">
+                <span>Request Staff</span><i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Deep Navy "Protecting Diverse Sectors" Section -->
+    <section id="sectors" class="py-20 lg:py-24 bg-[#091022] text-white tactical-grid-dark">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div class="max-w-2xl">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/[0.06] border border-[#F5B700]/35 font-mono text-[11px] text-[#F5B700] uppercase tracking-wider mb-3">
+              Our Services Area
+            </span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-white">
+              Protecting <span class="gold-underline">Diverse Sectors</span> Across 11+ Domains
+            </h2>
+          </div>
+          <p class="text-sm text-slate-400 max-w-md">
+            Select a primary sector to inspect tailored SOPs, or review our complete 11-sector coverage directory below.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div id="sector-tabs" class="reveal flex flex-wrap gap-2.5 mb-8" role="tablist" aria-label="Sectors Served">
+          <button type="button" role="tab" aria-selected="true" data-sector="residential" class="sector-tab active px-4 py-2.5 rounded-full text-sm font-display font-semibold transition-all">
+            Condominiums &amp; Societies
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-sector="retail" class="sector-tab px-4 py-2.5 rounded-full text-sm font-display font-semibold transition-all">
+            Malls, Supermarkets &amp; Retail
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-sector="manufacturing" class="sector-tab px-4 py-2.5 rounded-full text-sm font-display font-semibold transition-all">
+            Industrial Sites &amp; Warehouses
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-sector="healthcare" class="sector-tab px-4 py-2.5 rounded-full text-sm font-display font-semibold transition-all">
+            Hospitals &amp; Institutions
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-sector="corporate" class="sector-tab px-4 py-2.5 rounded-full text-sm font-display font-semibold transition-all">
+            Banks, Hotels &amp; Events
+          </button>
+        </div>
+
+        <!-- Active Sector Spotlight Card -->
+        <div id="sector-panel" class="reveal dark-glass-card rounded-3xl border border-[#F5B700]/30 p-6 sm:p-10 mb-8 transition-all duration-300">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 space-y-5">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#F5B700]/15 border border-[#F5B700]/40 text-[#F5B700] font-mono text-xs">
+                <i id="sector-icon" data-lucide="home" class="w-4 h-4"></i>
+                <span id="sector-badge">SECTOR DOSSIER // RESIDENTIAL SOCIETIES</span>
+              </div>
+              <h3 id="sector-title" class="font-display font-bold text-2xl sm:text-3xl text-white">
+                Condominium &amp; Residential Societies
+              </h3>
+              <p id="sector-description" class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                Disciplined gate security, visitor &amp; delivery verification, night patrolling, basement parking checks, and dedicated housekeeping coordination for gated residential communities.
+              </p>
+              <div id="sector-protocols" class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2"></div>
+              <div class="pt-3">
+                <button
+                  id="sector-quote-btn"
+                  type="button"
+                  class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#F5B700] hover:bg-amber-400 text-[#091022] font-display font-bold text-sm transition-colors shadow-lg"
+                >
+                  <i data-lucide="shield-check" class="w-4 h-4"></i>
+                  <span>Request Quote for This Sector</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+              <div class="p-5 rounded-2xl bg-white/[0.04] border border-white/10">
+                <p class="font-mono text-[11px] text-slate-400 uppercase">Primary Focus</p>
+                <p id="sector-risk" class="font-display font-semibold text-base text-white mt-2">Visitor Control &amp; Night Rounds</p>
+              </div>
+              <div class="p-5 rounded-2xl bg-white/[0.04] border border-white/10">
+                <p class="font-mono text-[11px] text-slate-400 uppercase">Supervision</p>
+                <p id="sector-sla" class="font-display font-semibold text-base text-[#F5B700] mt-2">24/7 Duty Briefing &amp; Checks</p>
+              </div>
+              <div class="p-5 rounded-2xl bg-white/[0.04] border border-white/10 col-span-2">
+                <p class="font-mono text-[11px] text-slate-400 uppercase">Recommended Deployment</p>
+                <p id="sector-stack" class="text-sm text-cyan-300 font-medium mt-2">
+                  Security Guards + Visitor Management + Housekeeping Team
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Complete 11-Sector Coverage Directory -->
+        <div class="reveal dark-glass-card rounded-2xl border border-white/10 p-6">
+          <p class="font-mono text-xs uppercase tracking-[0.2em] text-[#F5B700] mb-4">Complete 11-Sector Coverage Directory</p>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 text-xs sm:text-sm">
+            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-white/[0.04] border border-white/10 text-slate-200"><i data-lucide="building" class="w-4 h-4 text-[#F5B700] shrink-0"></i><span>Condominium &amp; Residential Societies</span></div>
+            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-white/[0.04] border border-white/10 text-slate-200"><i data-lucide="shopping-bag" class="w-4 h-4 text-cyan-400 shrink-0"></i><span>Shopping Malls &amp; Retail Complexes</span></div>
+            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-white/[0.04] border border-white/10 text-slate-200"><i data-lucide="graduation-cap" class="w-4 h-4 text-[#F5B700] shrink-0"></i><span>Schools &amp; Universities</span></div>
+            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-white/[0.04] border border-white/10 text-slate-200"><i data-lucide="heart-pulse" class="w-4 h-4 text-cyan-400 shrink-0"></i><span>Hospitals &amp; Healthcare Facilities</span></div>
+            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-white/[0.04] border border-white/10 text-slate-200"><i data-lucide="utensils" class="w-4 h-4 text-[#F5B700] shrink-0"></i><span>Restaurants &amp; Bars</span></div>
+            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-white/[0.04] border border-white/10 text-slate-200"><i data-lucide="hotel" class="w-4 h-4 text-cyan-400 shrink-0"></i><span>Hotels &amp; Resorts</span></div>
+            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-white/[0.04] border border-white/10 text-slate-200"><i data-lucide="landmark" class="w-4 h-4 text-[#F5B700] shrink-0"></i><span>Banks &amp; Financial Institutions</span></div>
+            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-white/[0.04] border border-white/10 text-slate-200"><i data-lucide="plane" class="w-4 h-4 text-cyan-400 shrink-0"></i><span>Airports &amp; Transportation Hubs</span></div>
+            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-white/[0.04] border border-white/10 text-slate-200"><i data-lucide="shopping-cart" class="w-4 h-4 text-[#F5B700] shrink-0"></i><span>Grocery &amp; Super Markets</span></div>
+            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-white/[0.04] border border-white/10 text-slate-200"><i data-lucide="users" class="w-4 h-4 text-cyan-400 shrink-0"></i><span>Special Events &amp; Crowd Management</span></div>
+            <div class="flex items-center gap-2.5 p-3 rounded-xl bg-white/[0.04] border border-white/10 text-slate-200 sm:col-span-2 lg:col-span-2"><i data-lucide="warehouse" class="w-4 h-4 text-[#F5B700] shrink-0"></i><span>Industrial Sites &amp; Warehouses</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Crisp Light Work Gallery Section -->
+    <section id="gallery" class="py-20 lg:py-24 bg-white text-slate-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div>
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 border border-amber-300 text-amber-900 font-mono text-[11px] font-semibold uppercase tracking-wider mb-3">
+              Work Gallery
+            </span>
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-[#091022]">
+              SS Control Personnel <span class="text-[#D97706] underline decoration-[#F5B700] decoration-4 underline-offset-4">on Active Duty</span>
+            </h2>
+          </div>
+          <p class="text-sm text-slate-600 max-w-md">
+            Authentic field deployments across shift briefings, event bouncer units, executive officers, armed posts, and 24/7 CCTV desks.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <button type="button" data-gallery-src="assets/gallery/team-lineup.jpg" data-gallery-caption="Pre-Duty Roll Call &amp; Supervisor Briefing" class="reveal gallery-item group relative h-64 rounded-2xl overflow-hidden border border-slate-200 shadow-md text-left focus:outline-none hover:border-[#F5B700] transition-all">
+            <img src="assets/gallery/team-lineup.jpg" alt="SS Control guards during pre-duty briefing" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#091022]/90 via-[#091022]/15 to-transparent"></div>
+            <div class="absolute bottom-3.5 left-4 right-4 flex items-center justify-between gap-2">
+              <span class="font-display font-semibold text-sm text-white">Pre-Duty Briefing &amp; Lineup</span>
+              <i data-lucide="maximize-2" class="w-4 h-4 text-[#F5B700]"></i>
+            </div>
+          </button>
+
+          <button type="button" data-gallery-src="assets/gallery/event-bouncers.jpg" data-gallery-caption="Event Security &amp; Bouncer Unit Deployment" class="reveal gallery-item group relative h-64 rounded-2xl overflow-hidden border border-slate-200 shadow-md text-left focus:outline-none hover:border-[#F5B700] transition-all">
+            <img src="assets/gallery/event-bouncers.jpg" alt="SS Control event bouncers team" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#091022]/90 via-[#091022]/15 to-transparent"></div>
+            <div class="absolute bottom-3.5 left-4 right-4 flex items-center justify-between gap-2">
+              <span class="font-display font-semibold text-sm text-white">Event Crowd &amp; Bouncer Unit</span>
+              <i data-lucide="maximize-2" class="w-4 h-4 text-[#F5B700]"></i>
+            </div>
+          </button>
+
+          <button type="button" data-gallery-src="assets/gallery/corporate-pso.jpg" data-gallery-caption="Executive &amp; Showroom Formal Security" class="reveal gallery-item group relative h-64 rounded-2xl overflow-hidden border border-slate-200 shadow-md text-left focus:outline-none hover:border-[#F5B700] transition-all">
+            <img src="assets/gallery/corporate-pso.jpg" alt="Suited SS Control executive security officers" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#091022]/90 via-[#091022]/15 to-transparent"></div>
+            <div class="absolute bottom-3.5 left-4 right-4 flex items-center justify-between gap-2">
+              <span class="font-display font-semibold text-sm text-white">Formal PSO &amp; Retail Officers</span>
+              <i data-lucide="maximize-2" class="w-4 h-4 text-[#F5B700]"></i>
+            </div>
+          </button>
+
+          <button type="button" data-gallery-src="assets/gallery/uniformed-officer.jpg" data-gallery-caption="Uniformed Security Supervisor" class="reveal gallery-item group relative h-64 rounded-2xl overflow-hidden border border-slate-200 shadow-md text-left focus:outline-none hover:border-[#F5B700] transition-all">
+            <img src="assets/gallery/uniformed-officer.jpg" alt="SS Control uniformed security officer" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#091022]/90 via-[#091022]/15 to-transparent"></div>
+            <div class="absolute bottom-3.5 left-4 right-4 flex items-center justify-between gap-2">
+              <span class="font-display font-semibold text-sm text-white">Uniformed Site Officer</span>
+              <i data-lucide="maximize-2" class="w-4 h-4 text-[#F5B700]"></i>
+            </div>
+          </button>
+
+          <button type="button" data-gallery-src="assets/gallery/armed-guard.jpg" data-gallery-caption="Licensed Armed Gunman Perimeter Duty" class="reveal gallery-item group relative h-64 rounded-2xl overflow-hidden border border-slate-200 shadow-md text-left focus:outline-none hover:border-[#F5B700] transition-all">
+            <img src="assets/gallery/armed-guard.jpg" alt="Licensed armed gunman on perimeter duty" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#091022]/90 via-[#091022]/15 to-transparent"></div>
+            <div class="absolute bottom-3.5 left-4 right-4 flex items-center justify-between gap-2">
+              <span class="font-display font-semibold text-sm text-white">Licensed Armed Gunman Post</span>
+              <i data-lucide="maximize-2" class="w-4 h-4 text-[#F5B700]"></i>
+            </div>
+          </button>
+
+          <button type="button" data-gallery-src="assets/gallery/control-room.jpg" data-gallery-caption="24/7 CCTV Surveillance &amp; Dispatch Desk" class="reveal gallery-item group relative h-64 rounded-2xl overflow-hidden border border-slate-200 shadow-md text-left focus:outline-none hover:border-[#F5B700] transition-all">
+            <img src="assets/gallery/control-room.jpg" alt="CCTV monitoring control desk" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#091022]/90 via-[#091022]/15 to-transparent"></div>
+            <div class="absolute bottom-3.5 left-4 right-4 flex items-center justify-between gap-2">
+              <span class="font-display font-semibold text-sm text-white">CCTV Control &amp; Dispatch Desk</span>
+              <i data-lucide="maximize-2" class="w-4 h-4 text-[#F5B700]"></i>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal for Work Gallery -->
+    <div id="gallery-lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-[#091022]/90 backdrop-blur-md p-4">
+      <div class="relative max-w-4xl w-full rounded-3xl overflow-hidden border border-[#F5B700]/40 bg-[#0E1730] shadow-2xl">
+        <button
+          id="lightbox-close-btn"
+          type="button"
+          aria-label="Close photo preview"
+          class="absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-[#091022]/85 border border-white/20 text-white hover:text-[#F5B700] flex items-center justify-center transition-colors"
+        >
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+        <img id="lightbox-img" src="" alt="" class="w-full max-h-[78vh] object-contain bg-[#091022]" />
+        <div class="px-5 py-3.5 border-t border-white/10 flex items-center justify-between">
+          <p id="lightbox-caption" class="font-display font-semibold text-sm text-white"></p>
+          <span class="font-mono text-[11px] text-[#F5B700]">SS CONTROL WORK GALLERY</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7. Split Contact & WhatsApp Inquiry Section (Reference Inspired Light Form + Navy Dispatch Card) -->
+    <section id="contact" class="py-20 lg:py-24 bg-slate-50 text-slate-900 border-t border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Gold & Navy Rapid Dispatch Banner -->
+        <div class="reveal mb-12 rounded-3xl p-6 bg-[#091022] text-white border border-[#F5B700]/35 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 shadow-xl">
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-xl bg-[#F5B700] text-[#091022] flex items-center justify-center shrink-0">
+              <i data-lucide="phone-call" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <p class="font-mono text-xs uppercase tracking-wider text-[#F5B700]">Direct Operations &amp; Rapid Dispatch</p>
+              <h3 class="font-display font-bold text-lg sm:text-xl text-white">Need Trained Guards, Bouncers, PSOs or Gunmen Immediately?</h3>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-3 w-full lg:w-auto">
+            <a
+              href="tel:+919718486714"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-[#F5B700] hover:bg-amber-400 text-[#091022] font-display font-bold text-sm transition-colors"
+            >
+              <i data-lucide="phone" class="w-4 h-4"></i>
+              <span>+91 97184-86714</span>
+            </a>
+            <a
+              href="tel:+919310636341"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-white/10 border border-white/20 hover:border-[#F5B700] text-white font-display font-semibold text-sm transition-colors"
+            >
+              <i data-lucide="phone" class="w-4 h-4 text-[#F5B700]"></i>
+              <span>+91 93106-36341</span>
+            </a>
+            <a
+              id="whatsapp-banner-btn"
+              href="https://wa.me/919718486714?text=Hello%20SS%20Control%20Security%20Services%2C%20I%20have%20an%20urgent%20security%20deployment%20inquiry."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="whatsapp-direct-link inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-emerald-500 hover:bg-emerald-400 text-[#091022] font-display font-bold text-sm transition-colors"
+            >
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>WhatsApp Desk</span>
+            </a>
+            <button
+              type="button"
+              id="copy-hotline-btn"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-white/5 border border-white/15 hover:border-[#F5B700] text-slate-200 text-xs font-mono transition-colors"
+            >
+              <i data-lucide="copy" class="w-3.5 h-3.5 text-[#F5B700]"></i>
+              <span id="copy-hotline-text">Copy Number</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Left Validated Inquiry Form -->
+          <div class="reveal lg:col-span-7 light-card rounded-3xl p-6 sm:p-9">
+            <div class="mb-6">
+              <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 border border-amber-300 text-amber-900 font-mono text-[11px] font-semibold uppercase tracking-wider mb-3">
+                Get In Touch
+              </span>
+              <h2 class="font-display font-bold text-3xl text-[#091022]">
+                Your Security <span class="text-[#D97706] underline decoration-[#F5B700] decoration-4 underline-offset-4">Starts Right Here</span>
+              </h2>
+              <p class="text-sm text-slate-600 mt-2">
+                Submit your site requirements below or send your inquiry directly to our WhatsApp dispatch desk.
+              </p>
+            </div>
+
+            <form id="inquiry-form" novalidate class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="lead-name" class="block text-xs font-semibold text-slate-700 mb-1.5">Full Name *</label>
+                  <input
+                    id="lead-name"
+                    name="name"
+                    type="text"
+                    required
+                    placeholder="Rajesh Sharma"
+                    class="form-input w-full rounded-xl bg-slate-50 border border-slate-300 px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-[#D97706] transition-colors"
+                  />
+                  <p class="field-error hidden text-xs text-red-600 mt-1"></p>
+                </div>
+                <div>
+                  <label for="lead-company" class="block text-xs font-semibold text-slate-700 mb-1.5">Company / Society / Site *</label>
+                  <input
+                    id="lead-company"
+                    name="company"
+                    type="text"
+                    required
+                    placeholder="Greenview Residency / Apex Logistics"
+                    class="form-input w-full rounded-xl bg-slate-50 border border-slate-300 px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-[#D97706] transition-colors"
+                  />
+                  <p class="field-error hidden text-xs text-red-600 mt-1"></p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="lead-email" class="block text-xs font-semibold text-slate-700 mb-1.5">Email Address *</label>
+                  <input
+                    id="lead-email"
+                    name="email"
+                    type="email"
+                    required
+                    placeholder="operations@company.in"
+                    class="form-input w-full rounded-xl bg-slate-50 border border-slate-300 px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-[#D97706] transition-colors"
+                  />
+                  <p class="field-error hidden text-xs text-red-600 mt-1"></p>
+                </div>
+                <div>
+                  <label for="lead-phone" class="block text-xs font-semibold text-slate-700 mb-1.5">Phone / WhatsApp Number *</label>
+                  <input
+                    id="lead-phone"
+                    name="phone"
+                    type="tel"
+                    required
+                    placeholder="+91 98110-12345"
+                    class="form-input w-full rounded-xl bg-slate-50 border border-slate-300 px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-[#D97706] transition-colors"
+                  />
+                  <p class="field-error hidden text-xs text-red-600 mt-1"></p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="lead-service" class="block text-xs font-semibold text-slate-700 mb-1.5">Required Service *</label>
+                  <select
+                    id="lead-service"
+                    name="service"
+                    required
+                    class="form-input w-full rounded-xl bg-slate-50 border border-slate-300 px-4 py-3 text-sm text-slate-900 focus:outline-none focus:border-[#D97706] transition-colors"
+                  >
+                    <option value="guards">Security Guards</option>
+                    <option value="bouncer">Bouncer Services</option>
+                    <option value="pso">PSO (Personal Security Officer)</option>
+                    <option value="gunman">Armed Gunman</option>
+                    <option value="event">Event Services &amp; Crowd Management</option>
+                    <option value="housekeeping">Housekeeping Staff</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="lead-site" class="block text-xs font-semibold text-slate-700 mb-1.5">Facility / Sector *</label>
+                  <select
+                    id="lead-site"
+                    name="site"
+                    required
+                    class="form-input w-full rounded-xl bg-slate-50 border border-slate-300 px-4 py-3 text-sm text-slate-900 focus:outline-none focus:border-[#D97706] transition-colors"
+                  >
+                    <option value="residential">Condominium &amp; Residential Society</option>
+                    <option value="retail">Shopping Mall, Supermarket &amp; Retail</option>
+                    <option value="manufacturing">Industrial Site &amp; Warehouse</option>
+                    <option value="healthcare">Hospital, School or University</option>
+                    <option value="corporate">Bank, Hotel, Restaurant or Event</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="lead-notes" class="block text-xs font-semibold text-slate-700 mb-1.5">Site Address &amp; Deployment Brief *</label>
+                <textarea
+                  id="lead-notes"
+                  name="notes"
+                  rows="4"
+                  required
+                  placeholder="Share site address, required guards/staff, shift timings, or event dates..."
+                  class="form-input w-full rounded-xl bg-slate-50 border border-slate-300 px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-[#D97706] transition-colors"
+                ></textarea>
+                <p class="field-error hidden text-xs text-red-600 mt-1"></p>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <input id="lead-consent" type="checkbox" required class="mt-0.5 w-4 h-4 accent-[#D97706] rounded" />
+                <label for="lead-consent" class="text-xs text-slate-600">
+                  I authorize SS Control Security Services to contact me by phone or WhatsApp regarding a site assessment and deployment proposal.
+                </label>
+              </div>
+              <p id="consent-error" class="hidden text-xs text-red-600 -mt-2"></p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                <button
+                  id="submit-inquiry-btn"
+                  type="submit"
+                  class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-[#F5B700] hover:bg-amber-400 text-[#091022] font-display font-bold text-sm shadow-md transition-all duration-300"
+                >
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  <span>Dispatch Audit Request</span>
+                </button>
+                <button
+                  id="whatsapp-form-btn"
+                  type="button"
+                  class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full bg-emerald-500 hover:bg-emerald-400 text-[#091022] font-display font-bold text-sm shadow-md transition-all duration-300"
+                >
+                  <i data-lucide="message-circle" class="w-4 h-4"></i>
+                  <span>Send Inquiry on WhatsApp</span>
+                </button>
+              </div>
+            </form>
+
+            <!-- Inline Submission Confirmation State -->
+            <div id="form-success-panel" class="hidden text-center py-8 space-y-4">
+              <div class="w-16 h-16 rounded-2xl bg-emerald-100 border border-emerald-300 text-emerald-700 flex items-center justify-center mx-auto">
+                <i data-lucide="shield-check" class="w-8 h-8"></i>
+              </div>
+              <h3 class="font-display font-bold text-2xl text-[#091022]">Audit Request Logged &amp; Routed</h3>
+              <p class="text-sm text-slate-600 max-w-md mx-auto">
+                Thank you, <span id="success-name" class="text-[#091022] font-bold"></span>. Our team (Sonu Kumar &amp; Santosh Kumar Singh) has received your inquiry and will coordinate shortly.
+              </p>
+              <div class="inline-block px-4 py-2 rounded-xl bg-slate-100 border border-slate-300 font-mono text-xs text-[#091022] font-semibold">
+                DISPATCH TICKET: <span id="success-ticket">SSC-2026-8419</span>
+              </div>
+              <div class="pt-3 flex flex-wrap items-center justify-center gap-3">
+                <a
+                  id="whatsapp-ticket-link"
+                  href="https://wa.me/919718486714"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-emerald-500 hover:bg-emerald-400 text-[#091022] text-xs font-display font-bold transition-colors"
+                >
+                  <i data-lucide="message-circle" class="w-4 h-4"></i>
+                  <span>Forward Ticket on WhatsApp</span>
+                </a>
+                <button
+                  type="button"
+                  id="reset-form-btn"
+                  class="px-5 py-2.5 rounded-full bg-slate-200 hover:bg-slate-300 text-xs font-semibold text-slate-800 transition-colors"
+                >
+                  Submit Another Site Request
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Navy Contact & Control Room Card -->
+          <div class="reveal lg:col-span-5 rounded-3xl bg-[#091022] text-white p-6 sm:p-8 border border-slate-800 shadow-xl space-y-6">
+            <div class="rounded-2xl overflow-hidden border border-white/10 h-52">
+              <img src="assets/gallery/control-room.jpg" alt="SS Control 24/7 monitoring desk" class="w-full h-full object-cover object-center" />
+            </div>
+
+            <div class="space-y-4">
+              <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10 flex items-start gap-3.5">
+                <i data-lucide="map-pin" class="w-5 h-5 text-[#F5B700] mt-0.5 shrink-0"></i>
+                <div>
+                  <h4 class="font-display font-semibold text-sm text-white">Head Office Address</h4>
+                  <p class="text-xs sm:text-sm text-slate-300 mt-0.5">F-146, Ground Floor, Sanjay Colony, Bhatti Mines, New Delhi - 110074</p>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10 flex items-start gap-3.5">
+                <i data-lucide="mail" class="w-5 h-5 text-[#F5B700] mt-0.5 shrink-0"></i>
+                <div class="space-y-1">
+                  <h4 class="font-display font-semibold text-sm text-white">Official Email Contacts</h4>
+                  <p class="text-xs sm:text-sm text-slate-300">
+                    <a href="mailto:sonukumar.sscss2025@outlook.com" class="hover:text-[#F5B700] transition-colors">sonukumar.sscss2025@outlook.com</a>
+                  </p>
+                  <p class="text-xs sm:text-sm text-slate-300">
+                    <a href="mailto:Santoshkumar.sscss2025@outlook.com" class="hover:text-[#F5B700] transition-colors">Santoshkumar.sscss2025@outlook.com</a>
+                  </p>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10 flex items-start gap-3.5">
+                <i data-lucide="phone" class="w-5 h-5 text-[#F5B700] mt-0.5 shrink-0"></i>
+                <div class="space-y-1">
+                  <h4 class="font-display font-semibold text-sm text-white">Direct Phone &amp; WhatsApp</h4>
+                  <p class="text-xs sm:text-sm text-slate-200 font-mono">
+                    <a href="tel:+919718486714" class="hover:text-[#F5B700] transition-colors">+91 97184-86714</a> (Sonu Kumar)
+                  </p>
+                  <p class="text-xs sm:text-sm text-slate-200 font-mono">
+                    <a href="tel:+919310636341" class="hover:text-[#F5B700] transition-colors">+91 93106-36341</a> (Santosh Kumar Singh)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Gold CTA Banner + Deep Navy Footer (Signature Reference Ending) -->
+  <footer class="relative z-10 bg-[#091022] text-slate-300 pt-14 pb-24 sm:pb-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Bold Gold Callout Banner -->
+      <div class="reveal mb-14 rounded-3xl bg-[#F5B700] text-[#091022] p-7 sm:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-2xl">
+        <div class="max-w-2xl">
+          <p class="font-mono text-xs uppercase tracking-[0.2em] font-bold text-[#091022]/80 mb-1">24/7 Protection Ready</p>
+          <h3 class="font-display font-bold text-2xl sm:text-3xl text-[#091022]">
+            Ready to Secure What Matters Most?
+          </h3>
+          <p class="text-sm text-[#091022]/85 mt-1.5">
+            Speak with our New Delhi command team for customized security guard, bouncer, PSO, gunman, or housekeeping deployments.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <a
+            href="#contact"
+            class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#091022] hover:bg-slate-800 text-white font-display font-bold text-sm transition-colors"
+          >
+            <span>Request Security Audit</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </a>
+          <a
+            href="https://wa.me/919718486714?text=Hello%20SS%20Control%20Security%20Services%2C%20I%20would%20like%20to%20inquire%20about%20security%20coverage."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="whatsapp-direct-link inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white hover:bg-slate-100 text-[#091022] font-display font-bold text-sm transition-colors"
+          >
+            <i data-lucide="message-circle" class="w-4 h-4 text-emerald-600"></i>
+            <span>WhatsApp Inquiry</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Footer Columns -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-white/10">
+        <div class="md:col-span-5 space-y-3">
+          <div class="flex items-center gap-3">
+            <img src="assets/logo.png" alt="SS Control Security Services Logo" class="w-10 h-10 object-contain shrink-0" />
+            <div>
+              <span class="font-display font-bold text-base sm:text-lg tracking-wider text-white block">SS CONTROL SECURITY SERVICES</span>
+              <span class="px-2 py-0.5 rounded bg-[#F5B700]/20 border border-[#F5B700]/40 font-mono text-[10px] text-[#F5B700] inline-block mt-0.5">NEW DELHI</span>
+            </div>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-400 max-w-sm leading-relaxed">
+            Trained security guards, bouncers, PSOs, armed gunmen, housekeeping staff, and event crowd management across residential, commercial, and industrial sectors.
+          </p>
+          <p class="text-xs text-slate-500">
+            F-146, Ground Floor, Sanjay Colony, Bhatti Mines, New Delhi - 110074
+          </p>
+        </div>
+
+        <div class="md:col-span-3 space-y-2.5">
+          <h4 class="font-display font-semibold text-xs uppercase tracking-wider text-[#F5B700]">Quick Navigation</h4>
+          <ul class="space-y-2 text-xs text-slate-400">
+            <li><a href="#why-us" class="hover:text-[#F5B700] transition-colors">About Us &amp; Founders</a></li>
+            <li><a href="#services" class="hover:text-[#F5B700] transition-colors">Core Services</a></li>
+            <li><a href="#sectors" class="hover:text-[#F5B700] transition-colors">Services Area</a></li>
+            <li><a href="#fleet-tech" class="hover:text-[#F5B700] transition-colors">Training &amp; Operations</a></li>
+            <li><a href="#gallery" class="hover:text-[#F5B700] transition-colors">Work Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 space-y-2.5">
+          <h4 class="font-display font-semibold text-xs uppercase tracking-wider text-[#F5B700]">Quick Actions</h4>
+          <div class="flex flex-wrap gap-2.5 pt-1">
+            <a href="#contact" class="px-3.5 py-2 rounded-full bg-[#F5B700] text-[#091022] text-xs font-bold hover:bg-amber-400 transition-colors">
+              Request Audit
+            </a>
+            <a href="tel:+919718486714" class="px-3.5 py-2 rounded-full bg-white/5 border border-white/15 text-xs font-mono text-slate-200 hover:border-[#F5B700] transition-colors">
+              +91 97184-86714
+            </a>
+            <a
+              href="https://wa.me/919718486714?text=Hello%20SS%20Control%20Security%20Services%2C%20I%20would%20like%20to%20inquire%20about%20security%20coverage."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="whatsapp-direct-link px-3.5 py-2 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-xs font-semibold text-emerald-300 hover:bg-emerald-500/30 transition-colors"
+            >
+              WhatsApp Desk
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>&copy; <span id="footer-year">2026</span> SS Control Security Services. All rights reserved.</p>
+        <p class="font-mono">FOUNDED BY SANTOSH KUMAR SINGH &amp; SONU KUMAR</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Inquiry Button -->
+  <a
+    id="whatsapp-fab"
+    href="https://wa.me/919718486714?text=Hello%20SS%20Control%20Security%20Services%2C%20I%20need%20a%20security%20deployment%20quote."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with SS Control Security on WhatsApp"
+    class="whatsapp-direct-link fixed bottom-5 right-5 z-30 inline-flex items-center gap-2.5 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-400 text-[#091022] font-display font-bold text-xs sm:text-sm shadow-[0_8px_30px_rgba(16,185,129,0.45)] border border-emerald-300/60 transition-all duration-300 hover:-translate-y-0.5"
+  >
+    <svg viewBox="0 0 24 24" class="w-5 h-5 fill-current shrink-0" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM17.85 16.05C17.61 16.72 16.44 17.34 15.89 17.42C15.39 17.5 14.76 17.53 14.07 17.31C13.65 17.17 13.11 16.99 12.42 16.69C9.52 15.44 7.62 12.52 7.48 12.33C7.34 12.14 6.3 10.76 6.3 9.33C6.3 7.9 7.05 7.2 7.31 6.91C7.58 6.62 7.89 6.55 8.08 6.55C8.27 6.55 8.46 6.55 8.63 6.56C8.81 6.57 9.05 6.49 9.29 7.06C9.53 7.64 10.11 9.07 10.18 9.22C10.25 9.37 10.3 9.54 10.21 9.73C10.11 9.92 10.07 10.04 9.92 10.21C9.78 10.38 9.61 10.59 9.48 10.72C9.33 10.87 9.18 11.03 9.35 11.33C9.52 11.62 10.11 12.59 10.99 13.37C12.12 14.37 13.07 14.69 13.36 14.84C13.65 14.98 13.82 14.96 14 14.77C14.17 14.57 14.74 13.9 14.94 13.61C15.14 13.32 15.34 13.37 15.61 13.46C15.89 13.56 17.36 14.29 17.66 14.44C17.96 14.58 18.16 14.66 18.23 14.78C18.31 14.9 18.31 15.38 17.85 16.05Z" />
+    </svg>
+    <span class="hidden sm:inline">WhatsApp Inquiry</span>
+    <span class="sm:hidden">WhatsApp</span>
+  </a>
+</body>
+</html>
